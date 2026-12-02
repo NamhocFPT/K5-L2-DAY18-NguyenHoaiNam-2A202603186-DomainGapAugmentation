@@ -1,0 +1,86 @@
+{
+  "name": "thu5",
+  "seed": 0,
+  "config": {
+    "note": "Dán vật thể giúp person nhưng vẫn sót nhiều vật nhỏ; thêm mosaic để ghép 4 ảnh làm vật thể nhỏ hơn và bối cảnh đa dạng hơn, kỳ vọng recall vật nhỏ tăng.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "mosaic": 1.0
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "real",
+      "paste_person": 3,
+      "paste_car": 3
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 30
+  },
+  "device": "0",
+  "train_seconds": 90,
+  "labels": "2f345dd81672",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 27,
+        "tp": 18,
+        "fp": 12,
+        "ap50": 57.5,
+        "recall": 66.7,
+        "precision": 60.0
+      },
+      "car": {
+        "support": 97,
+        "tp": 62,
+        "fp": 18,
+        "ap50": 73.8,
+        "recall": 63.9,
+        "precision": 77.5
+      },
+      "all": {
+        "support": 124,
+        "tp": 80,
+        "fp": 30,
+        "ap50": 65.7,
+        "recall": 64.5,
+        "precision": 72.7
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 99.7,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 2,
+        "ap50": 99.8,
+        "recall": 100.0,
+        "precision": 96.0
+      }
+    }
+  }
+}

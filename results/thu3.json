@@ -1,0 +1,80 @@
+{
+  "name": "thu3",
+  "seed": 0,
+  "config": {
+    "note": "100 hay 200 synth cho AP50 gần như bằng nhau và person vẫn yếu; thêm lật ngang để đa dạng hướng của người và xe, kỳ vọng person và recall tăng.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 92,
+  "labels": "2f345dd81672",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 27,
+        "tp": 13,
+        "fp": 9,
+        "ap50": 52.8,
+        "recall": 48.1,
+        "precision": 59.1
+      },
+      "car": {
+        "support": 97,
+        "tp": 68,
+        "fp": 15,
+        "ap50": 72.0,
+        "recall": 70.1,
+        "precision": 81.9
+      },
+      "all": {
+        "support": 124,
+        "tp": 81,
+        "fp": 24,
+        "ap50": 62.4,
+        "recall": 65.3,
+        "precision": 77.1
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 0,
+        "ap50": 99.4,
+        "recall": 96.2,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 0,
+        "ap50": 99.7,
+        "recall": 97.9,
+        "precision": 100.0
+      }
+    }
+  }
+}

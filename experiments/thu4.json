@@ -1,0 +1,19 @@
+{
+  "note": "Ảnh misses của thu3 cho thấy model hay sót người và xe nhỏ ở xa; dán thêm người và xe cỡ nhỏ vào ảnh thật để tăng ví dụ loại này, kỳ vọng recall và person tăng.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "real",
+    "paste_person": 3,
+    "paste_car": 3
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

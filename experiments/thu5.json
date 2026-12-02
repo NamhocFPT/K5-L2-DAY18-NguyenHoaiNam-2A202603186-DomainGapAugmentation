@@ -1,0 +1,20 @@
+{
+  "note": "Dán vật thể giúp person nhưng vẫn sót nhiều vật nhỏ; thêm mosaic để ghép 4 ảnh làm vật thể nhỏ hơn và bối cảnh đa dạng hơn, kỳ vọng recall vật nhỏ tăng.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 1.0
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "real",
+    "paste_person": 3,
+    "paste_car": 3
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

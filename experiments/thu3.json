@@ -1,0 +1,14 @@
+{
+  "note": "100 hay 200 synth cho AP50 gần như bằng nhau và person vẫn yếu; thêm lật ngang để đa dạng hướng của người và xe, kỳ vọng person và recall tăng.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,12 @@
+{
+  "note": "Ảnh thật chỉ có 30 tấm nên model học thuộc; thêm 200 ảnh synth đa dạng để xem AP50 thật có tăng không.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

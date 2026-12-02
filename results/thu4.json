@@ -1,0 +1,85 @@
+{
+  "name": "thu4",
+  "seed": 0,
+  "config": {
+    "note": "Ảnh misses của thu3 cho thấy model hay sót người và xe nhỏ ở xa; dán thêm người và xe cỡ nhỏ vào ảnh thật để tăng ví dụ loại này, kỳ vọng recall và person tăng.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "real",
+      "paste_person": 3,
+      "paste_car": 3
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 30
+  },
+  "device": "0",
+  "train_seconds": 89,
+  "labels": "2f345dd81672",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 27,
+        "tp": 16,
+        "fp": 9,
+        "ap50": 57.2,
+        "recall": 59.3,
+        "precision": 64.0
+      },
+      "car": {
+        "support": 97,
+        "tp": 67,
+        "fp": 23,
+        "ap50": 72.7,
+        "recall": 69.1,
+        "precision": 74.4
+      },
+      "all": {
+        "support": 124,
+        "tp": 83,
+        "fp": 32,
+        "ap50": 65.0,
+        "recall": 66.9,
+        "precision": 72.2
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 2,
+        "ap50": 100.0,
+        "recall": 97.9,
+        "precision": 95.9
+      }
+    }
+  }
+}

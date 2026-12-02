@@ -1,0 +1,86 @@
+{
+  "name": "thu6",
+  "seed": 0,
+  "config": {
+    "note": "Mosaic chỉ tăng 0.7 điểm và làm giảm recall; ảnh thật chỉ chiếm 30/160 ảnh train, lặp ảnh thật 3 lần để ưu tiên miền thật, kỳ vọng AP50 thật và precision tăng.",
+    "real": 3,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "mosaic": 1.0
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "real",
+      "paste_person": 3,
+      "paste_car": 3
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 100,
+    "augmented": 30
+  },
+  "device": "0",
+  "train_seconds": 92,
+  "labels": "2f345dd81672",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 27,
+        "tp": 17,
+        "fp": 10,
+        "ap50": 56.0,
+        "recall": 63.0,
+        "precision": 63.0
+      },
+      "car": {
+        "support": 97,
+        "tp": 68,
+        "fp": 19,
+        "ap50": 75.6,
+        "recall": 70.1,
+        "precision": 78.2
+      },
+      "all": {
+        "support": 124,
+        "tp": 85,
+        "fp": 29,
+        "ap50": 65.8,
+        "recall": 68.5,
+        "precision": 74.6
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}
